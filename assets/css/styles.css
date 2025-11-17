@@ -1,0 +1,70 @@
+/* 
+======================================================
+    Autor: Kevin del Jesus González Maas
+    Archivo: styles.css
+    Fecha: 04/11/2025
+    Descripción: Estilos personalizados para la interfaz 
+======================================================
+*/
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Tabla */
+table tbody tr:hover {
+    background-color: #f4f8ff;
+    transition: background-color 0.3s ease;
+}
+
+/* Botones de acción */
+.btn-icon {
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #6c757d;
+    transition: color 0.2s ease;
+}
+.btn-icon.btn-editar:hover { color: #0d6efd; }
+.btn-icon.btn-eliminar:hover { color: #dc3545; }
+
+/* Notificaciones */
+.alert-container {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1055;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Caja individual de alerta */
+.alert-box {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 270px;
+    animation: fadeInRight 0.4s ease forwards;
+}
+
+/* Colores al pasar el mouse sobre los botones */
+.alert-success { border-left: 4px solid #198754; }
+.alert-error { border-left: 4px solid #dc3545; }
+
+.alert-text {
+    color: #333;
+    font-weight: 500;
+}
+
+/* Animaciones de entrada y salida */
+@keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(100%); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeOutRight {
+    to { opacity: 0; transform: translateX(100%); }
+}
